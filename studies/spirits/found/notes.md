@@ -2,6 +2,8 @@
 
 Every fact carries the URL of the page it was read on (read 2026-12-03). Wikipedia and the Ghibli wiki were read as article text through each site's API. The Ghibli wiki is fan-written, not official.
 
+The photographs in this folder are other people's. Each is under the Creative Commons licence named for it in `sources.json`, with its author and its page on Wikimedia Commons; the licence at the root of this repository does not cover them.
+
 ## Soot sprites (susuwatari)
 
 - Name: susuwatari, "wandering soot"; also Makkuro kurosuke, "pitch black". They appear in My Neighbor Totoro (1988) and Spirited Away (2001). https://en.wikipedia.org/wiki/Susuwatari
