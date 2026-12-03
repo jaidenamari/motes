@@ -1,0 +1,24 @@
+{
+  "name": "motes",
+  "version": "0.1.0",
+  "description": "Pictures drawn in dots: a still grid of thresholds, seeded noise, shapes, and plates that render to canvas, PNG and SVG.",
+  "private": true,
+  "license": "0BSD",
+  "repository": "github:jaidenamari/motes",
+  "type": "module",
+  "files": ["src"],
+  "engines": { "node": ">=20.15" },
+  "exports": {
+    ".": "./src/index.js",
+    "./node": "./src/node.js",
+    "./browser": "./src/browser.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "study": "esbuild studies/spirits/page.js --bundle --format=iife --outfile=studies/spirits/page.bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "fast-check": "^4.0.0"
+  }
+}

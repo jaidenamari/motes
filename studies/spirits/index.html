@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small sticky spirits: a study</title>
+<style>
+  :root { color-scheme: dark; --deep: #0b0f0a; --panel: #1c211a; --rule: #3b4636; --text: #dcd4c1; --dim: #afa994; --phos: #7fd6c0; --gold: #e3b15c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--deep); color: var(--text); font: 17px/1.55 Charter, 'Iowan Old Style', Georgia, serif; }
+  main { max-width: 906px; margin: 0 auto; padding: 3rem 12px 6rem; } /* 880 of picture: the forest at two pixels a dot */
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .4rem; font-weight: 600; }
+  h2 { font-size: 1.25rem; margin: 3.5rem 0 .6rem; color: var(--phos); font-weight: 600; }
+  p, ul, ol { max-width: 64ch; }
+  li { margin: .3rem 0; }
+  a { color: var(--phos); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .lede { color: var(--dim); }
+  canvas { display: block; image-rendering: pixelated; max-width: 100%; height: auto; }
+  .plate { margin: 1rem 0; border: 1px solid var(--rule); background: var(--deep); }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .bar { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center; margin: .6rem 0; font: 14px/1.4 ui-monospace, 'SF Mono', Menlo, monospace; color: var(--dim); }
+  .bar label { display: inline-flex; gap: .4rem; align-items: center; }
+  button, select { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--rule); padding: .35rem .7rem; min-height: 2rem; cursor: pointer; }
+  button:hover { border-color: var(--phos); }
+  input[type=range] { accent-color: var(--phos); }
+  input[type=checkbox] { accent-color: var(--phos); width: 1rem; height: 1rem; }
+  #found { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px 12px; margin: 1rem 0; }
+  #found figure { margin: 0; }
+  #found img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--rule); }
+  figcaption { font-size: 14px; line-height: 1.4; margin-top: .4rem; color: var(--dim); }
+  figcaption b { color: var(--text); font-weight: 600; }
+  small { font-size: 12px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; max-width: 64ch; }
+  dt { color: var(--gold); font: 14px/1.9 ui-monospace, 'SF Mono', Menlo, monospace; }
+  dd { margin: 0; }
+  @media (max-width: 640px) { .pair { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Small sticky spirits</h1>
+  <p class="lede">An experiment for the forest: little round things with gluey stalks, which roll, shift, stick, and sit still. Drawn in dots with motes. This is the second pass: fewer of them, some without eyes, and they have begun to notice each other and the trees.</p>
+
+  <h2>What was looked at</h2>
+  <p><b>Soot sprites.</b> The <i>susuwatari</i>, "wandering soot", of Hayao Miyazaki's <i>My Neighbor Totoro</i> (1988) and <i>Spirited Away</i> (2001): pitch-black, fuzzy, the size of a golf ball, with two large eyes. An old house is full of them. They go quickly from light into shadow and leave soot where they were, and when the family proves to be good people they all move on together. In the bathhouse they put out thin limbs to carry coal, and are fed star-shaped sweets thrown on the floor like grain to chickens. No stills are copied here. To read: <a href="https://en.wikipedia.org/wiki/Susuwatari">Wikipedia on susuwatari</a>, the <a href="https://ghibli.fandom.com/wiki/Susuwatari">fan wiki</a>, and Studio Ghibli's own pages for <a href="https://www.ghibli.jp/works/totoro/">Totoro</a> and <a href="https://www.ghibli.jp/works/chihiro/">Spirited Away</a>, which have stills.</p>
+  <p><b>Sticky plants.</b> A sundew catches insects with stalked glands, each holding a drop of glue at its tip. The glue is nearly all water, and so elastic that it can be <a href="https://jnanobiotechnology.biomedcentral.com/articles/10.1186/1477-3155-8-20">drawn into threads a metre long</a>; pulled far, a thread gathers into <a href="https://doi.org/10.1039/C1SM05815K">beads on a string</a>. A cannabis flower is covered in stalked glands too, a round head of resin on a stem, and the resin goes <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071647/">from clear to cloudy to amber</a> as the head ripens. Photographs from Wikimedia Commons, scaled down, each linked to its page there. The fuller notes, with a link for each fact, are in <a href="found/notes.md">found/notes.md</a>.</p>
+  <div id="found"></div>
+
+  <h2>What was taken from each</h2>
+  <ul>
+    <li><b>From the soot sprites:</b> a round body, two eyes and no other face; many of them, and small; shy, quick to sit still.</li>
+    <li><b>From the sundew:</b> the glue is a drop at the end of a stalk, not a coat. So the spirit sticks by its tips, and the body stays clean and round.</li>
+    <li><b>From glue pulled out into threads:</b> a stuck stalk stretches, thins, beads, and breaks; it leaves a drop behind, and the drop dries.</li>
+    <li><b>From the resin glands:</b> a head that light goes through, gathering on the far side, and three ripenesses, clear, milky and amber, which could be a spirit's age.</li>
+    <li><b>From one sundew gland seen close:</b> a clear drop with a red head inside it. That is the fifth look, with a pink heart.</li>
+  </ul>
+
+  <h2>The spirit, at every size</h2>
+  <p>Five looks, top to bottom: <b>coal</b>, soot-dark with a lit rim; then <b>clear</b>, <b>milky</b> and <b>amber</b>; then <b>dew</b>, clear with a pink heart. Sizes are the body's radius in dots: <span id="sizes"></span>. Most of them in the forest are the four smallest.</p>
+  <div class="plate"><canvas id="looks" role="img" aria-label="Five kinds of round spirit with drooping stalks, each drawn at eight sizes from a few dots to a large one with eyes and a shine."></canvas></div>
+  <p>Under about four dots of radius there is no room for shading, so a small one is two flat inks, a keyline of dark, and eyes.</p>
+  <p>About two in three have eyes. The rest are the same five without, and are nearer the plants: a drop with a glint on it.</p>
+  <div class="plate"><canvas id="blind" role="img" aria-label="The five kinds again at the five larger sizes, without eyes: round drops with a glint and drooping stalks."></canvas></div>
+
+  <h2>How it gets about</h2>
+  <p>It is a small simulation and not a drawn loop. Free stalks hang under their drops and sway. One that touches the floor sticks there. When the spirit wants to go, the stuck stalks hold it back; it strains, they stretch thin, and they let go one at a time, so it goes in lurches. It rolls, so the stalks come round and stick again. Each one chooses for itself when to sit, shift a little, or roll somewhere. A stalk that lets go leaves its drop and a bead or two on the floor, which dry away: the soot left behind, in glue. The letting go is invented. The one abstract read on it says a real thread beads and stays.</p>
+  <div class="bar">
+    <button id="close-hold" type="button"></button>
+    <label>look <select id="close-look"></select></label>
+    <span>now: <span id="mood"></span></span>
+  </div>
+  <div class="plate"><canvas id="close" role="img" aria-label="Two large spirits on a bare floor, one with eyes and one without, rolling, sticking, and meeting."></canvas></div>
+  <p>One roll held still, three tenths of a second between pictures, top to bottom.</p>
+  <div class="pair">
+    <div class="plate"><canvas id="strip-coal" role="img" aria-label="Six pictures of a coal spirit rolling to the right, its stalks stretching behind it and letting go."></canvas></div>
+    <div class="plate"><canvas id="strip-amber" role="img" aria-label="Six pictures of an amber spirit rolling to the right, its stalks stretching behind it and letting go."></canvas></div>
+  </div>
+
+  <h2>What they notice</h2>
+  <ul>
+    <li><b>Each other.</b> One that comes close to another stops, and looks; a large one's eyes go a dot wider for a moment. A stalk on that side reaches over, if it is long enough, and sticks to the other. When they part, the threads between them stretch and let go. A stalk stuck to somebody pulls on both, so one sitting can be tugged a little by the other leaving.</li>
+    <li><b>Room.</b> Two cannot be in one place. Each gives way, the smaller more.</li>
+    <li><b>Company.</b> Now and then one goes to see another on purpose. Having met, it is not so curious again for a while. One asleep wakes when another goes by.</li>
+    <li><b>Trees.</b> It goes round a trunk, by the way its aim lies or else the nearer. A stalk that touches the bark sticks to it. Often one goes behind a tree and stays there a while, looking out from one side with its eyes open.</li>
+    <li><b>Its own luck.</b> One that cannot get where it is going gives up after a few seconds, and thinks of something else.</li>
+  </ul>
+  <p>The two above meet often, because the floor is short. In the forest it is rarer.</p>
+
+  <h2>In the forest</h2>
+  <p>The birches are the ones motes already draws. Spirits farther back are smaller, and pass behind the trunks. There are few on purpose: six to begin with, to be found and not counted.</p>
+  <div class="bar">
+    <button id="forest-hold" type="button"></button>
+    <label>how many <input id="count" type="range" min="1" max="24" value="6"> <span id="count-says"></span></label>
+    <span id="which">
+      <label><input type="checkbox" value="coal" checked> coal</label>
+      <label><input type="checkbox" value="clear" checked> clear</label>
+      <label><input type="checkbox" value="milky" checked> milky</label>
+      <label><input type="checkbox" value="amber" checked> amber</label>
+      <label><input type="checkbox" value="dew" checked> dew</label>
+    </span>
+    <button id="again" type="button">Another forest</button>
+  </div>
+  <div class="plate"><canvas id="forest" role="img" aria-label="A birch wood at night with small round spirits roving the floor."></canvas></div>
+
+  <h2>Known faults</h2>
+  <ul>
+    <li>Clear ones are nearly the colour of the grass and are easy to lose. Amber and coal read best.</li>
+    <li>The pink heart sits under the eyes, and there it reads as an open mouth.</li>
+    <li>At the large sizes the hanging stalks can read as legs. Small, they read as fuzz, which is nearer what was wanted.</li>
+    <li>In the forest most are too small for a meeting to read: two dots stop beside each other. The pair above shows what is meant.</li>
+    <li>Two can be half inside one another for a moment before they give way.</li>
+    <li>A trunk is known only by its foot. Where a birch leans, a stalk may stick a dot or two off the bark. Not looked for.</li>
+    <li>They do not notice the pointer, or whoever is looking.</li>
+  </ul>
+
+  <h2>Settled so far, and still open</h2>
+  <ul>
+    <li>Settled: the five colours stay. Some have eyes and some do not. Few in a forest.</li>
+    <li>Open: are the three ripenesses ages of one spirit, or kinds?</li>
+    <li>Open: should they notice the pointer, or a visitor's arrival?</li>
+    <li>Open: are these the motes, or are motes the dots and these something else?</li>
+  </ul>
+</main>
+<script src="page.bundle.js"></script>
+</body>
+</html>
