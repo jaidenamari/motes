@@ -105,7 +105,8 @@ test('an SVG drawn back is the plate: every inked dot once, in its own ink', () 
   fc.assert(fc.property(plate, scale, (p, s) => {
     const text = svg(p, { s, title: 'a <plate> & its "dots"' });
     assert.match(text, new RegExp(`^<svg xmlns="http://www.w3.org/2000/svg" width="${p.w * s}" height="${p.h * s}" viewBox="0 0 ${p.w} ${p.h}" `));
-    assert.match(text, /<title>a &lt;plate&gt; &amp; its &quot;dots&quot;<\/title>/);
+    assert.match(text, / role="img"><title>a &lt;plate&gt; &amp; its &quot;dots&quot;<\/title>/);
+    assert.match(svg(p, { s }), / aria-hidden="true">(<path|<\/svg>)/, 'with no title it is hidden, never an image without a name');
     const back = new Array(p.w * p.h).fill(null);
     for (const [, col, d] of text.matchAll(/<path fill="([^"]+)" d="([^"]+)"\/>/g)) {
       for (const [, x, y, n, m] of d.matchAll(/M(\d+) (\d+)h(\d+)v1h-(\d+)z/g)) {
